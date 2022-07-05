@@ -1,6 +1,6 @@
 Welcome to the icebeartodo wiki!
 
-## [Database Schema](https://github.com/JYi97/iceBearList/wiki/Database-Schema)
+## [Database Schema](https://github.com/JYi97/icebeartodo/wiki/Database-Schema)
 
 Database Tables and Relationships
 
