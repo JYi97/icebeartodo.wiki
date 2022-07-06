@@ -15,7 +15,7 @@
 
 ## Sign-up Page
 * A user that is not logged in will see the sign-in page.
-  * `/login`
+  * `/signup`
   * Displays a form where credentials can be entered.
   * Displays a sign-up button that will enter user's information to create an account.
   * Displays a log-in button that will take users to the log-in page.
