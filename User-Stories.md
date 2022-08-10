@@ -75,15 +75,15 @@
     * I want to be able to view a specific activity and its contents.
 
 ## Updating Activity
-* As a logged in user, I want to be able to edit an activity by clicking an Edit button associated with the an activity anywhere that an activity appears.
-  * When I'm on the /today or /folders/:id pages:
+* As a logged in user, I want to be able to edit an activity by clicking an Edit button associated with the activity.
+  * When I'm on the /folders/:id pages:
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to an activity I have made.
       * So that I can add or remove an activity associated with that specific folder.
 
 ## Deleting Activity
-* As a logged in user, I want to be able to delete my watchlists by clicking an Delete button associated with the watchlist anywhere that watchlist appears.
-  * When I'm on the /folders or /folders/:id pages:
+* As a logged in user, I want to be able to delete my activities by clicking a Delete button associated with the activity.
+  * When I'm on the /folders/:id pages:
     * When I click the "Delete" button a modal confirmation will be shown
     * I can click "Confirm Delete" to permanently delete an activity I have posted.
       * So that when I realize there's nothing important to do in the folders, I can delete it.
